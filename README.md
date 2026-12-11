@@ -4,8 +4,8 @@ Ecart is a full-stack e-commerce web application developed using React.js, Node.
 
 ## Live Demo
 
-- **Frontend:** [https://ecommercelatest-tau.vercel.app]
-- **Backend:** [https://fullstackbackend-b1ww.onrender.com]
+- **Frontend:** [Ecart Live Application](https://ecommercelatest-tau.vercel.app)
+- **Backend:** [Backend API](https://fullstackbackend-b1ww.onrender.com)
 
 ## Features
 
@@ -112,16 +112,24 @@ git clone https://github.com/KowsalyaGit/Ecart-Full-Stack.git
 cd Ecart-Full-Stack
 ```
 
+
 ### 2. Backend Setup
+
+Navigate to the backend folder:
 
 ```bash
 cd backend
+```
+
+Install the required dependencies:
+
+```bash
 npm install
 ```
 
-Configure the environment variables in `config/config.env`.
+Create a `config.env` file inside the `backend/config/` folder and configure your required environment variables.
 
-Start the backend:
+Start the backend server:
 
 ```bash
 npm start
