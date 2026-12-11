@@ -26,6 +26,29 @@ Ecart is a full-stack e-commerce web application developed using React.js, Node.
 - View all customer orders
 - Update order status
 
+## 📸 Application Screenshots
+
+### Home Page
+![Home Page](screenshots/HomePage.png)
+
+### Product Details
+![Product Details](screenshots/ProductDetails.png)
+
+### Login
+![Login](screenshots/Login.png)
+
+### Register
+![Register](screenshots/Register.png)
+
+### Shopping Cart
+![Shopping Cart](screenshots/Cart.png)
+
+### Admin Dashboard
+![Admin Dashboard](screenshots/AdminDashboard.png)
+
+### Admin Orders Management
+![Admin Orders Management](screenshots/AdminOrdersManagement.png)
+
 ## Technologies Used
 
 ### Frontend
