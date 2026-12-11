@@ -5,7 +5,7 @@ Ecart is a full-stack e-commerce web application developed using React.js, Node.
 ## Live Demo
 
 - **Frontend:** [Ecart Live Application](https://ecommercelatest-tau.vercel.app)
-- **Backend:** [Backend API](https://fullstackbackend-b1ww.onrender.com)
+- **Backend API Base URL:** https://fullstackbackend-b1ww.onrender.com/api/v1
 
 ## Features
 
