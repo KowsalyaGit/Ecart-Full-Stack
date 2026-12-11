@@ -27,12 +27,6 @@ app.use("/api/v1", productRoutes);
 app.use("/api/v1", orderRoutes);
 app.use("/api/v1", authRoutes);
 
-app.get("/", (req, res) => {
-  res.status(200).json({
-    success: true,
-    message: "Ecart Backend API is running",
-  });
-});
 
 app.listen(process.env.PORT, () => {
   console.log(
